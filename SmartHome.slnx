@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/backend/">
+    <Project Path="backend/SmartHome.Api/SmartHome.Api.csproj" />
+  </Folder>
+  <Folder Name="/frontend/">
+    <Project Path="frontend/SmartHome.Web/SmartHome.Web.csproj" />
+  </Folder>
+</Solution>
